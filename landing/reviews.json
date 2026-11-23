@@ -1,12 +1,18 @@
 {
   "rating": 4.8,
-  "count": 206,
+  "count": 207,
   "mapsUri": "https://maps.google.com/?cid=13934619566903784372&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "placeName": "HV Auto Glass Denver",
   "address": "5255 Sheridan Blvd, Arvada, CO 80002, USA",
   "attributedTo": "HV Auto Glass Denver",
-  "fetchedAt": "2026-11-16T19:37:02.911Z",
+  "fetchedAt": "2026-11-23T21:26:28.305Z",
   "quotes": [
+    {
+      "author": "Michael Valdez",
+      "text": "The whole team was amazing to work with, got me in same day, even being fully booked. Fast, clean honest work. Would definitely use again, hopefully I don’t need to but would definitely recommend them.",
+      "rating": 5,
+      "when": "in the last week"
+    },
     {
       "author": "Makala Enyonyi Magro",
       "text": "I love the guy you sent me, he was friendly and quick, in less than 20 min,my window was done. He even clean my car inside. I'll be recommending him whenever I need you guys.",
@@ -18,12 +24,6 @@
       "text": "⭐⭐⭐⭐⭐\n\nGreat service! They replaced the windshield on my Freightliner truck professionally and quickly. The price was reasonable, and the quality of the work was excellent. The staff was friendly, helpful, and professional. I’m very satisfied with the service and would definitely recommend them to other truck drivers!",
       "rating": 5,
       "when": "a month ago"
-    },
-    {
-      "author": "Jennifer Jones",
-      "text": "I called and got a quote and someone came out and replaced my windshield in like 10 mins..they were fast and nice and professional",
-      "rating": 5,
-      "when": "3 weeks ago"
     }
   ]
 }
