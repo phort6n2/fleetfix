@@ -1,21 +1,21 @@
 {
   "rating": 4.8,
-  "count": 212,
+  "count": 216,
   "mapsUri": "https://maps.google.com/?cid=13934619566903784372&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "placeName": "HV Auto Glass Denver",
   "address": "5255 Sheridan Blvd, Arvada, CO 80002, USA",
   "attributedTo": "HV Auto Glass Denver",
-  "fetchedAt": "2026-11-30T22:37:08.745Z",
+  "fetchedAt": "2026-12-07T22:52:35.371Z",
   "quotes": [
     {
       "author": "Brenda Arellano",
       "text": "I definitely would recommend they where very affordable compared to other places in the area. They were very responsive and arrived on time. They did an amazing job. They got it done fast. So if your looking for a place to replace a window I would definitely recommend them over any other place.",
       "rating": 5,
-      "when": "in the last week"
+      "when": "a week ago"
     },
     {
-      "author": "Michael Valdez",
-      "text": "The whole team was amazing to work with, got me in same day, even being fully booked. Fast, clean honest work. Would definitely use again, hopefully I don’t need to but would definitely recommend them.",
+      "author": "Platina Auto Spa",
+      "text": "HV auto glass is amazing! I’ve used them at least 30+ times now and they deliver great quality and service every single time. My clients are always happy and have yet to have complaints or returns. Thank you a ton to the team at HV for exceptional service",
       "rating": 5,
       "when": "a week ago"
     },
@@ -23,7 +23,7 @@
       "author": "Makala Enyonyi Magro",
       "text": "I love the guy you sent me, he was friendly and quick, in less than 20 min,my window was done. He even clean my car inside. I'll be recommending him whenever I need you guys.",
       "rating": 5,
-      "when": "a month ago"
+      "when": "2 months ago"
     }
   ]
 }
